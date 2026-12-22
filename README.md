@@ -1,2 +1,2 @@
-# yashmanglani.github.io
+# yashmanglanii.github.io
 Personal Portfolio Website
